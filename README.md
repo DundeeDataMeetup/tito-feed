@@ -1,6 +1,6 @@
 # tito-feed
 
-Cloudflare Worker that proxies Tito checkout feeds and enriches events with parsed start/end datetimes.
+Cloudflare Worker that proxies Tito event feeds and enriches events with parsed start/end datetimes.
 
 ## How it works
 
