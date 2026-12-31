@@ -33,17 +33,17 @@ Cloudflare Worker that proxies Tito event feeds and enriches events with parsed 
 
 Request:
 
-`GET /dundee-data-meetup/feb-2026`
+`GET /dundee-data-meetup`
 
 Also supported:
 
-- `GET /dundee-data-meetup/feb-2026.json`
-- `GET /dundee-data-meetup/feb-2026.ics`
-- `GET /dundee-data-meetup/feb-2026.rss`
+- `GET /dundee-data-meetup.json`
+- `GET /dundee-data-meetup.ics`
+- `GET /dundee-data-meetup.rss`
 
 Upstream fetched by the worker:
 
-`https://checkout.tito.io/dundee-data-meetup/feb-2026.json`
+`https://checkout.tito.io/dundee-data-meetup.json`
 
 Response shape:
 
